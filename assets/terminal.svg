@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" role="img" aria-label="irisparadox, Computer Engineering student">
+	<style>
+		text { font-family: "Courier New", Courier, monospace; font-size: 20px; fill: #9fe6b0; }
+		.big { font-size: 48px; font-weight: bold; letter-spacing: 6px; }
+		.amber { fill: #e8a838; }
+		.l { opacity: 0; animation: on .1s forwards; }
+		.cur { animation: blink 1s steps(1) infinite; }
+		@keyframes on { to { opacity: 1; } }
+		@keyframes blink { 50% { opacity: 0; } }
+		@media (prefers-reduced-motion: reduce) {
+			.l { opacity: 1; animation: none; }
+			.cur { animation: none; }
+		}
+	</style>
+	<defs>
+		<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+			<rect width="4" height="2" fill="#000" opacity=".28"/>
+		</pattern>
+		<radialGradient id="glow" r="70%">
+			<stop offset="0" stop-color="#17301f"/>
+			<stop offset="1" stop-color="#060c08"/>
+		</radialGradient>
+	</defs>
+
+	<rect width="800" height="340" rx="18" fill="#b5aa90"/>
+	<rect x="16" y="16" width="768" height="284" rx="22" fill="#3b372e"/>
+	<rect x="26" y="26" width="748" height="264" rx="18" fill="url(#glow)"/>
+
+	<text class="l" x="52" y="66" style="animation-delay:.3s">PERSONNEL TERMINAL // MADRID</text>
+	<text class="l big" x="50" y="134" style="animation-delay:.9s">IRISPARADOX</text>
+	<text class="l" x="52" y="184" style="animation-delay:1.6s">&gt; ROLE: COMPUTER ENGINEERING STUDENT</text>
+	<text class="l" x="52" y="214" style="animation-delay:2.1s">&gt; SITE: UNIVERSIDAD COMPLUTENSE</text>
+	<text class="l amber" x="52" y="244" style="animation-delay:2.6s">&gt; WARNING: BARE METAL. PURE C.</text>
+	<g class="l" style="animation-delay:3.1s">
+		<rect class="cur" x="52" y="258" width="12" height="20" fill="#9fe6b0"/>
+	</g>
+
+	<rect x="26" y="26" width="748" height="264" rx="18" fill="url(#scan)"/>
+	<circle cx="44" cy="320" r="6" fill="#e8a838"/>
+	<rect x="640" y="313" width="44" height="14" rx="2" fill="#3b372e"/>
+	<rect x="692" y="313" width="44" height="14" rx="2" fill="#3b372e"/>
+	<rect x="744" y="313" width="28" height="14" rx="2" fill="#a5482f"/>
+</svg>

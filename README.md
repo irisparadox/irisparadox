@@ -1,71 +1,60 @@
-<h1 align="center">fprintf(stdout, "Hello World!\n"); 👋 I'm irisparadox:</h1>
+<p align="center">
+	<img src="assets/terminal.svg" width="100%" alt="irisparadox terminal" />
+</p>
 
-###
+### `> CREW FILE`
 
-<div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=irisparadox&theme=tokyonight&show_icons=true&hide_border=false&count_private=true" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs?username=irisparadox&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=tokyonight&hide_border=false" height="150" alt="languages graph"  />
-</div>
+I'm a Computer Engineering student at **Complutense University of Madrid**. I mostly write data structures and algorithms in **C/C++ and Java**, and do bare-metal programming for embedded systems. I'm also a 3D artist with many years of modeling experience, and I love astronomy, art and music.
 
-###
+### `> PRIMARY SYSTEM: ilib_c`
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" height="30" alt="blender logo" />
-  <img width="12" />
+A low-level **C99** library featuring a Linux-inspired user-space kernel.
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="c logo" />
-  <img width="12" />
+- Cooperative scheduling, scheduler classes and per-core runqueues
+- Task management and x86-64 context switching
+- Simulated syscall handling
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="cplusplus logo" />
-  <img width="12" />
+It also covers the core building blocks:
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo" />
-  <img width="12" />
+```text
+halloc ....... heap allocator with red-black tree pointer validation
+ihstmap ...... Swiss-table hashmap
+ilisti ....... intrusive linked list
+dsetuf ....... union-find
+graph.h ...... CSR graphs: BFS, DFS, Dijkstra, Floyd-Warshall, Kruskal
+linalg.h ..... typed vectors and matrices, RVV-inspired naming
+```
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cmake/cmake-original.svg" height="30" alt="cmake logo" />
-  <img width="12" />
+[`ACCESS SOURCE`](https://github.com/irisparadox/ilib_c)
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/emacs/emacs-original.svg" height="30" alt="emacs logo" />
-  <img width="12" />
+### `> MISSION LOG`
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="30" alt="intellij logo" />
-  <img width="12" />
+- [**FFT ocean simulation**](https://github.com/irisparadox/CUDA_FFT_PROJECT): shader work using CUDA.
+- [**BOPPBIPP3**](https://github.com/irisparadox/BOPPBIPP3): a custom 32-bit CPU written in VHDL.
+- **Meteor G1**: a RISC-V 64-bit CPU design, with a microarchitecture inspired by XiangShan.
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" height="30" alt="visual studio logo" />
-  <img width="12" />
+### `> EQUIPMENT MANIFEST`
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="30" alt="vscode logo" />
-</div>
+```text
+LANGUAGES .... C, C++, C#
+BUILD ........ CMake
+EDITORS ...... Emacs, IntelliJ, Visual Studio, VS Code
+ART .......... Blender
+```
 
-###
+### `> DIAGNOSTICS`
 
-<div align="center">
-  <a href="https://bsky.app/profile/irisparadox.bsky.social" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Bluesky_Logo.svg" height="30" alt="bluesky logo" />
-  </a>
-</div>
+<p align="center">
+	<img height="150" alt="GitHub stats" src="https://github-readme-stats-eight-theta.vercel.app/api?username=irisparadox&show_icons=true&count_private=true&bg_color=0a140d&title_color=e8a838&text_color=9fe6b0&icon_color=e8a838&border_color=b5aa90" />
+	<img height="150" alt="Top languages" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs?username=irisparadox&layout=compact&langs_count=5&bg_color=0a140d&title_color=e8a838&text_color=9fe6b0&border_color=b5aa90" />
+</p>
 
+<img src="https://raw.githubusercontent.com/irisparadox/irisparadox/output/snake.svg" alt="Contribution snake" />
 
+### `> OPEN CHANNELS`
 
-###
+[`BLUESKY`](https://bsky.app/profile/irisparadox.bsky.social) · [`SPOTIFY`](https://open.spotify.com/artist/2Ubm853gnUsFHOgZxQoQxd)
 
-<img align="right" height="150" src="https://imgur.com/LzVR9rG.gif"  />
-
-### **Computer Engineer**
-
-Welcome to my GitHub profile!
-- 🎓 I am currently a _Computer Engineering_ student at **Complutense University of Madrid**, in Spain.
-- 🌱 I tend to code lots of things, mostly data structures and algorithms in **c/c++ and Java**.
-- 🧇 I do bare-metal programming for embedded systems. **Pure C baby!**
-- 🌄 Sometimes I like to program shader stuff too, like [this cool project of a FFT ocean simulation](https://github.com/irisparadox/CUDA_FFT_PROJECT), using **CUDA**! :)
-- 💻 I also design hardware stuff. You can check [this repository](https://github.com/irisparadox/BOPPBIPP3), which is a 32 bit custom CPU made in VHDL.
-- ⚡ I love astronomy, art, and music. I am a 3D artist too, with many years of experience on modeling.
-- 🎶 You can check my spotify page [here](https://open.spotify.com/artist/2Ubm853gnUsFHOgZxQoQxd)!
-
-###
-
-<br clear="both">
-
-<img src="https://raw.githubusercontent.com/irisparadox/irisparadox/output/snake.svg" alt="Snake animation" />
-
-###
+```text
+END OF FILE_
+```

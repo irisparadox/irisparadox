@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>irisparadox terminal</title>
+<style>
+:root{--fg:#bfe8d2;--dim:#6fa68c;--bg:#06100c}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#000;overflow:hidden}
+#t{position:absolute;left:50%;top:50%;width:800px;height:600px;background:#2b2a25;border-radius:38px;padding:18px;font:17px/1.55 "Courier New",Courier,monospace;color:var(--fg);text-shadow:0 0 5px rgba(150,240,200,.45)}
+#s{position:relative;width:764px;height:564px;border-radius:34px;background:radial-gradient(circle,#17332a,var(--bg) 85%);overflow:hidden}
+#s:after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(rgba(0,0,0,.3) 0 1px,transparent 1px 3px)}
+header{position:absolute;left:22px;right:22px;top:16px;height:60px;border-bottom:6px double var(--fg);display:flex;justify-content:space-between;align-items:center}
+h1{font-size:32px;letter-spacing:6px}
+header p{font-size:14px;line-height:1.4;text-align:right;color:var(--dim)}
+nav{position:absolute;left:22px;top:92px;width:200px;height:416px;display:flex;flex-direction:column;gap:8px}
+button{font:inherit;color:inherit;background:none;border:2px solid var(--dim);cursor:pointer;text-shadow:inherit;font-weight:bold}
+button:hover{border-color:var(--fg);background:rgba(191,232,210,.12)}
+button:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:-5px}
+button[aria-selected=true]{background:var(--fg);border-color:var(--fg);color:var(--bg);text-shadow:none}
+nav button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+svg{width:48px;height:36px;fill:none;stroke:currentColor;stroke-width:3}
+main{position:absolute;left:238px;right:22px;top:92px;height:416px;border:2px solid var(--fg);display:flex;flex-direction:column}
+#files{display:flex;flex-wrap:wrap;gap:6px;padding:8px;border-bottom:2px solid var(--fg)}
+#files button{font-size:14px;padding:3px 9px}
+h2{font-size:19px;padding:10px 16px 0;letter-spacing:1px}
+article{flex:1;overflow:auto;padding:8px 16px 14px;scrollbar-color:var(--dim) transparent}
+article div{white-space:pre-wrap;min-height:1.55em}
+article a{display:inline-block;margin:14px 10px 0 0;padding:2px 10px;border:2px solid var(--fg);color:inherit;text-decoration:none;font-weight:bold}
+article a:hover{background:var(--fg);color:var(--bg);text-shadow:none}
+footer{position:absolute;left:22px;right:22px;bottom:12px;border-top:2px solid var(--fg);padding-top:6px;font-size:14px;color:var(--dim)}
+</style></head><body>
+<div id="t"><div id="s">
+<header><h1>IRISPARADOX</h1><p>PERSONAL TERMINAL<br>MADRID STATION</p></header>
+<nav id="folders" aria-label="Folders"></nav>
+<main><div id="files"></div><h2 id="name"></h2><article id="doc" aria-live="polite"></article></main>
+<footer>CLICK TO SELECT &nbsp; [UP/DOWN] FOLDER &nbsp; [LEFT/RIGHT] FILE</footer>
+</div></div>
+<script>
+const D=[{"n": "PERSONNEL", "f": [{"n": "CREW FILE: IRIS", "l": [["h", "PROFILE"], "Computer Engineering student at Universidad", "Complutense de Madrid. Class of 2027.", "", ["h", "FOCUS"], "C and C++, compilers, 3D engines, OpenGL,", "computer architecture, OS and ISA design.", "Data structures and algorithms in C/C++ and Java.", "Bare-metal embedded programming."], "a": []}, {"n": "OFF DUTY", "l": [["h", "3D ART"], "3D artist with years of modeling.", "Tool of choice: Blender.", "", ["h", "ALSO"], "Astronomy, art and music.", ""], "a": [["SPOTIFY", "https://open.spotify.com/artist/2Ubm853gnUsFHOgZxQoQxd"], ["BLUESKY", "https://bsky.app/profile/irisparadox.bsky.social"]]}]}, {"n": "SYSTEMS", "f": [{"n": "ILIB_C: KERNEL", "l": ["Low-level C99 library with a Linux-inspired", "user-space kernel.", "", ["h", "INSIDE"], "- Cooperative scheduling", "- Scheduler classes, per-core runqueues", "- Task management", "- x86-64 context switching", "- Simulated syscalls"], "a": [["OPEN SOURCE", "https://github.com/irisparadox/ilib_c"]]}, {"n": "ILIB_C: MODULES", "l": ["halloc ..... heap allocator, red-black tree", "             validation", "ihstmap .... Swiss-table hashmap", "ilisti ..... intrusive linked list", "dsetuf ..... union-find", "graph.h .... CSR graphs: BFS, DFS, Dijkstra,", "             Kruskal...", "linalg.h ... typed vectors and matrices,", "             RVV-inspired naming"], "a": [["OPEN SOURCE", "https://github.com/irisparadox/ilib_c"]]}]}, {"n": "MISSION LOG", "f": [{"n": "FFT OCEAN SIMULATION", "l": [["h", "STACK"], "CUDA and OpenGL.", "", ["h", "METHOD"], "Ocean surface from a JONSWAP spectrum,", "brought to the spatial domain with an IFFT.", ""], "a": [["OPEN SOURCE", "https://github.com/irisparadox/CUDA_FFT_PROJECT"]]}, {"n": "BOPPBIPP3", "l": [["h", "CLASS"], "Custom 32-bit CPU.", "", ["h", "LANGUAGE"], "Written in VHDL.", ""], "a": [["OPEN SOURCE", "https://github.com/irisparadox/BOPPBIPP3"]]}, {"n": "METEOR G1", "l": [["h", "CLASS"], "RISC-V 64-bit CPU.", "", ["h", "DESIGN"], "Microarchitecture inspired by XiangShan."], "a": []}, {"n": "S3CEV40 PARKING METER", "l": [["h", "CLASS"], "Bare-metal firmware.", "", ["h", "TARGET"], "ARM7TDMI, on the S3CEV40 board."], "a": []}]}, {"n": "EQUIPMENT", "f": [{"n": "LANGUAGES", "l": ["C", "C++", "C#", "Java", "VHDL"], "a": []}, {"n": "TOOLS", "l": [["h", "BUILD"], "CMake", "", ["h", "EDITORS"], "Emacs, IntelliJ, Visual Studio, VS Code", "", ["h", "ART"], "Blender"], "a": []}]}];
+let d=0,f=0;
+const $=i=>document.getElementById(i);
+function el(tag,text,parent){const x=document.createElement(tag);x.textContent=text;parent.append(x);return x}
+const icon='<svg viewBox="0 0 60 44" aria-hidden="true"><path d="M2 2h20l7 8h29v32H2zM2 17h56"/></svg>';
+const tabs=D.map((o,i)=>{const b=el('button','',$('folders'));b.innerHTML=icon;el('span',o.n,b);b.onclick=()=>{d=i;f=0;draw()};return b});
+function draw(){
+ tabs.forEach((b,i)=>b.setAttribute('aria-selected',i==d));
+ $('files').replaceChildren();
+ D[d].f.forEach((o,i)=>{const b=el('button',o.n,$('files'));b.setAttribute('aria-selected',i==f);b.onclick=()=>{f=i;draw()}});
+ const o=D[d].f[f];$('name').textContent=o.n;$('doc').replaceChildren();$('doc').scrollTop=0;
+ o.l.forEach(l=>{const h=Array.isArray(l);const x=el('div',h?l[1]:l,$('doc'));if(h)x.style.fontWeight='bold'});
+ o.a.forEach(([n,u])=>{const a=el('a',n,$('doc'));a.href=u;a.target='_blank';a.rel='noopener'});
+}
+addEventListener('keydown',e=>{
+ const v={ArrowUp:-1,ArrowDown:1}[e.key],h={ArrowLeft:-1,ArrowRight:1}[e.key];
+ if(!v&&!h)return;e.preventDefault();
+ if(v){d=(d+v+D.length)%D.length;f=0}else{const n=D[d].f.length;f=(f+h+n)%n}
+ draw()});
+function fit(){$('t').style.transform='translate(-50%,-50%) scale('+Math.min(innerWidth/800,innerHeight/600)+')'}
+addEventListener('resize',fit);fit();draw();
+</script></body></html>
